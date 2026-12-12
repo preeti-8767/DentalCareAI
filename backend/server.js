@@ -7,15 +7,17 @@ const fs = require('fs');
 const path = require('path');
 
 const app = express();
-const PORT = 5000;
+const PORT = Number(process.env.PORT) || 5000;
 
 app.use(cors());
-app.use(express.json());
+app.use(express.json({ limit: '128kb' }));
 
 const dataDir = path.join(__dirname, 'data');
 const db = new Database(path.join(__dirname, 'dentalcare.db'));
 
 db.pragma('foreign_keys = ON');
+db.pragma('journal_mode = WAL');
+app.use('/api/reception', require('./reception-routes')(db));
 
 db.exec(`
   CREATE TABLE IF NOT EXISTS patients (
@@ -302,7 +304,7 @@ async function start() {
   try {
     await importCsvData();
 
-    app.listen(PORT, () => {
+    app.listen(PORT, process.env.HOST || '127.0.0.1', () => {
       console.log(`DentalCareAI API: http://localhost:${PORT}`);
       console.log(`Health check: http://localhost:${PORT}/api/health`);
       console.log(`Dashboard: http://localhost:${PORT}/api/dashboard`);

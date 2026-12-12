@@ -1,7 +1,8 @@
+import ClinicProduct from './ClinicProduct.jsx';
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import './App.css';
 
-const API = 'http://localhost:5000/api';
+const API = '/api';
 const NAV = [
   { id: 'Dashboard', icon: '▦' },
   { id: 'Appointments', icon: '▣' },
@@ -245,6 +246,8 @@ export default function App() {
       <script>window.onload=()=>{setTimeout(()=>{window.focus();window.print()},350)};</script></body></html>`);
     printWindow.document.close();
   }
+
+  if (page === 'Dashboard') return <ClinicProduct onLegacy={() => goTo('Appointments')} />;
 
   return (
     <div className="dc-app">

@@ -1,16 +1,27 @@
-# React + Vite
+# DentalCareAI
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+React/Vite clinic workspace with an Express/SQLite booking engine, Retell-compatible voice tools, and an automatically refreshed doctor schedule.
 
-Currently, two official plugins are available:
+Start the entire project (backend and frontend):
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+```powershell
+npm run dev
+```
 
-## React Compiler
+The command above starts both servers. For frontend-only troubleshooting:
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+```powershell
+npm run dev:frontend
+```
 
-## Expanding the ESLint configuration
+Clinic workspace: http://127.0.0.1:5173/
+Doctor schedule: http://127.0.0.1:5173/#doctor
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Use Clinic setup to configure actual clinic rules, and Test workflow to exercise booking, information-only calls, declined bookings and callbacks. Test data is separated from live records. Historical patient, billing and reporting features remain accessible through Historical clinic records.
+
+The application does not yet have a connected telephone number. See [VOICE_SETUP.md](VOICE_SETUP.md) for live-call setup, provider tool schemas, deployment boundaries and remaining production requirements.
+
+```powershell
+npm test --prefix backend
+npm run build
+```

@@ -1,0 +1,76 @@
+[
+  {
+    "name": "clinic_info",
+    "description": "Read the current clinic details, FAQs, timezone, date, doctors, services and operating hours at the start of the call. Never invent clinic information.",
+    "method": "POST",
+    "path": "/api/reception/agent/clinic_info",
+    "parameters": { "type": "object", "properties": {}, "additionalProperties": false }
+  },
+  {
+    "name": "check_availability",
+    "description": "Get available slots for a configured service and date. Slots are not reserved until book_appointment succeeds.",
+    "method": "POST",
+    "path": "/api/reception/agent/check_availability",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "date": { "type": "string", "description": "Exact clinic-local date in YYYY-MM-DD, resolved using clinic_info current date and timezone." },
+        "service": { "type": "string", "description": "Exact service name from clinic_info." },
+        "doctor": { "type": "string", "description": "Optional exact configured doctor name, only when the patient requests one." }
+      },
+      "required": ["date", "service"],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "book_appointment",
+    "description": "Commit ONE appointment after the patient explicitly confirms their name, callback phone, service, date, time and doctor. Only announce a confirmed booking after success=true. On slot conflict check again and get new confirmation.",
+    "method": "POST",
+    "path": "/api/reception/agent/book_appointment",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "patient_name": { "type": "string", "description": "Patient's full name, confirmed verbally." },
+        "phone": { "type": "string", "description": "Callback phone confirmed verbally, preferably including country code." },
+        "date": { "type": "string", "description": "Exact selected YYYY-MM-DD date from check_availability." },
+        "time": { "type": "string", "description": "Exact selected HH:mm 24-hour time from check_availability." },
+        "doctor": { "type": "string", "description": "Exact doctor name in the selected slot." },
+        "service": { "type": "string", "description": "Exact service name in the selected slot." },
+        "confirmed": { "type": "boolean", "description": "True ONLY after the caller explicitly agrees to all booking details." }
+      },
+      "required": ["patient_name", "phone", "date", "time", "doctor", "service", "confirmed"],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "request_callback",
+    "description": "Queue reception follow-up for questions outside clinic knowledge, requests for staff, rescheduling or cancelling existing visits. This does not create or change an appointment.",
+    "method": "POST",
+    "path": "/api/reception/agent/request_callback",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "patient_name": { "type": "string", "description": "Caller's name." },
+        "phone": { "type": "string", "description": "Callback phone confirmed with caller." },
+        "reason": { "type": "string", "description": "Concise, factual reason the caller wants staff assistance." }
+      },
+      "required": ["patient_name", "phone", "reason"],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "finish_call",
+    "description": "Record the outcome before ending a call that did not create a booking or callback. Respect callers who do not want an appointment.",
+    "method": "POST",
+    "path": "/api/reception/agent/finish_call",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "outcome": { "type": "string", "enum": ["Information only", "Declined booking", "Disconnected"], "description": "The actual outcome. Do not classify a booking or callback as information only." },
+        "summary": { "type": "string", "description": "Brief factual summary of caller intent and the answer provided." }
+      },
+      "required": ["outcome", "summary"],
+      "additionalProperties": false
+    }
+  }
+]
