@@ -1,0 +1,851 @@
+patient_id,age_bracket,gender,acquisition_channel,first_visit_date,locality
+1,26-35,Female,Walk-in,2025-08-21,Ville Area
+2,36-45,Male,Voice Agent Call,2025-09-27,Ville Area
+3,18-25,Female,Website Booking,2025-03-23,Ville Area
+4,46-55,Male,Referral,2025-09-04,Ville Area
+5,56-65,Male,Voice Agent Call,2025-08-03,Ville Area
+6,26-35,Male,Website Booking,2025-01-11,Ville Area
+7,36-45,Male,Website Booking,2025-03-26,Ville Area
+8,18-25,Male,Website Booking,2025-07-24,Ville Area
+9,36-45,Female,Voice Agent Call,2025-03-22,Ville Area
+10,36-45,Female,Voice Agent Call,2025-10-22,Ville Area
+11,36-45,Male,Voice Agent Call,2025-10-04,Ville Area
+12,65+,Female,Walk-in,2025-09-12,Ville Area
+13,26-35,Male,Walk-in,2025-04-12,Ville Area
+14,36-45,Male,Website Booking,2025-12-15,Ville Area
+15,18-25,Female,Voice Agent Call,2025-02-07,Ville Area
+16,46-55,Male,Website Booking,2025-02-05,Ville Area
+17,36-45,Male,Referral,2025-08-08,Ville Area
+18,46-55,Female,Referral,2025-09-23,Ville Area
+19,36-45,Female,Voice Agent Call,2025-12-21,Ville Area
+20,26-35,Male,Website Booking,2025-01-29,Ville Area
+21,26-35,Male,Referral,2025-10-29,Ville Area
+22,26-35,Male,Website Booking,2025-07-30,Ville Area
+23,26-35,Female,Voice Agent Call,2025-01-17,Ville Area
+24,65+,Female,Voice Agent Call,2025-10-09,Ville Area
+25,18-25,Female,Walk-in,2025-11-08,Ville Area
+26,46-55,Female,Voice Agent Call,2025-05-19,Ville Area
+27,26-35,Male,Referral,2025-08-20,Ville Area
+28,36-45,Male,Voice Agent Call,2025-03-01,Ville Area
+29,26-35,Male,Walk-in,2025-03-18,Ville Area
+30,36-45,Female,Website Booking,2025-09-13,Ville Area
+31,18-25,Female,Walk-in,2025-08-10,Ville Area
+32,36-45,Female,Website Booking,2025-07-14,Ville Area
+33,36-45,Male,Voice Agent Call,2025-03-01,Ville Area
+34,18-25,Male,Walk-in,2025-04-09,Ville Area
+35,26-35,Female,Referral,2025-09-07,Ville Area
+36,26-35,Male,Walk-in,2025-03-25,Ville Area
+37,26-35,Male,Voice Agent Call,2025-10-21,Ville Area
+38,26-35,Female,Walk-in,2025-04-08,Ville Area
+39,36-45,Female,Walk-in,2025-11-29,Ville Area
+40,26-35,Female,Website Booking,2025-03-19,Ville Area
+41,46-55,Female,Voice Agent Call,2025-05-25,Ville Area
+42,18-25,Male,Website Booking,2025-02-22,Ville Area
+43,46-55,Female,Voice Agent Call,2025-03-31,Ville Area
+44,36-45,Male,Voice Agent Call,2025-09-29,Ville Area
+45,18-25,Male,Referral,2025-11-23,Ville Area
+46,26-35,Female,Walk-in,2025-05-12,Ville Area
+47,26-35,Female,Referral,2025-07-05,Ville Area
+48,26-35,Female,Voice Agent Call,2025-10-03,Ville Area
+49,26-35,Male,Website Booking,2025-02-25,Ville Area
+50,36-45,Male,Voice Agent Call,2025-10-16,Ville Area
+51,56-65,Male,Voice Agent Call,2025-08-06,Ville Area
+52,36-45,Female,Voice Agent Call,2025-05-19,Ville Area
+53,46-55,Female,Voice Agent Call,2025-07-12,Ville Area
+54,46-55,Male,Walk-in,2025-09-05,Ville Area
+55,36-45,Female,Voice Agent Call,2025-09-06,Ville Area
+56,56-65,Male,Voice Agent Call,2025-10-07,Ville Area
+57,18-25,Female,Walk-in,2025-02-10,Ville Area
+58,18-25,Female,Voice Agent Call,2025-02-27,Ville Area
+59,36-45,Male,Walk-in,2025-12-14,Ville Area
+60,26-35,Female,Voice Agent Call,2025-12-20,Ville Area
+61,26-35,Male,Referral,2025-07-04,Ville Area
+62,56-65,Male,Walk-in,2025-11-13,Ville Area
+63,46-55,Female,Website Booking,2025-11-03,Ville Area
+64,26-35,Male,Referral,2025-02-25,Ville Area
+65,56-65,Female,Website Booking,2025-07-16,Ville Area
+66,26-35,Female,Referral,2025-08-07,Ville Area
+67,56-65,Female,Walk-in,2025-01-08,Ville Area
+68,18-25,Male,Referral,2025-11-16,Ville Area
+69,36-45,Male,Voice Agent Call,2025-03-29,Ville Area
+70,46-55,Male,Voice Agent Call,2025-11-16,Ville Area
+71,36-45,Female,Walk-in,2025-02-01,Ville Area
+72,26-35,Female,Voice Agent Call,2025-10-25,Ville Area
+73,26-35,Female,Walk-in,2025-02-16,Ville Area
+74,56-65,Female,Website Booking,2025-12-11,Ville Area
+75,18-25,Male,Voice Agent Call,2025-04-07,Ville Area
+76,26-35,Female,Website Booking,2025-12-18,Ville Area
+77,56-65,Female,Walk-in,2025-09-17,Ville Area
+78,36-45,Female,Website Booking,2025-12-29,Ville Area
+79,26-35,Female,Voice Agent Call,2025-06-09,Ville Area
+80,18-25,Female,Voice Agent Call,2025-02-14,Ville Area
+81,65+,Female,Referral,2025-01-24,Ville Area
+82,26-35,Male,Referral,2025-08-03,Ville Area
+83,36-45,Female,Referral,2025-08-03,Ville Area
+84,56-65,Male,Website Booking,2025-01-26,Ville Area
+85,56-65,Male,Voice Agent Call,2025-03-25,Ville Area
+86,36-45,Female,Walk-in,2025-11-09,Ville Area
+87,36-45,Male,Website Booking,2025-07-07,Ville Area
+88,65+,Male,Website Booking,2025-09-01,Ville Area
+89,56-65,Female,Walk-in,2025-07-16,Ville Area
+90,46-55,Male,Voice Agent Call,2025-03-30,Ville Area
+91,46-55,Female,Referral,2025-10-21,Ville Area
+92,56-65,Female,Website Booking,2025-02-04,Ville Area
+93,46-55,Female,Walk-in,2025-05-09,Ville Area
+94,46-55,Female,Website Booking,2025-06-19,Ville Area
+95,26-35,Male,Website Booking,2025-09-03,Ville Area
+96,18-25,Male,Website Booking,2025-01-23,Ville Area
+97,26-35,Female,Voice Agent Call,2025-10-19,Ville Area
+98,18-25,Female,Website Booking,2025-04-01,Ville Area
+99,18-25,Female,Walk-in,2025-07-15,Ville Area
+100,26-35,Female,Voice Agent Call,2025-06-03,Ville Area
+101,18-25,Female,Website Booking,2025-06-18,Ville Area
+102,36-45,Female,Referral,2025-06-11,Ville Area
+103,36-45,Male,Walk-in,2025-01-19,Ville Area
+104,26-35,Male,Voice Agent Call,2025-12-19,Ville Area
+105,18-25,Female,Referral,2025-03-02,Ville Area
+106,46-55,Male,Voice Agent Call,2025-06-25,Ville Area
+107,26-35,Male,Website Booking,2025-11-25,Ville Area
+108,46-55,Female,Voice Agent Call,2025-05-18,Ville Area
+109,65+,Female,Website Booking,2025-04-07,Ville Area
+110,36-45,Male,Voice Agent Call,2025-04-14,Ville Area
+111,26-35,Female,Voice Agent Call,2025-02-26,Ville Area
+112,18-25,Male,Voice Agent Call,2025-03-21,Ville Area
+113,56-65,Female,Website Booking,2025-07-30,Ville Area
+114,18-25,Female,Website Booking,2025-09-30,Ville Area
+115,26-35,Male,Website Booking,2025-01-19,Ville Area
+116,36-45,Female,Voice Agent Call,2025-07-03,Ville Area
+117,26-35,Female,Website Booking,2025-01-21,Ville Area
+118,56-65,Female,Voice Agent Call,2025-11-06,Ville Area
+119,18-25,Female,Voice Agent Call,2025-08-05,Ville Area
+120,36-45,Female,Website Booking,2025-05-27,Ville Area
+121,26-35,Female,Website Booking,2025-07-30,Ville Area
+122,36-45,Female,Website Booking,2025-08-14,Ville Area
+123,65+,Female,Voice Agent Call,2025-08-28,Ville Area
+124,18-25,Male,Voice Agent Call,2025-12-07,Ville Area
+125,18-25,Female,Voice Agent Call,2025-09-01,Ville Area
+126,26-35,Female,Voice Agent Call,2025-03-28,Ville Area
+127,46-55,Male,Voice Agent Call,2025-02-17,Ville Area
+128,46-55,Female,Referral,2025-06-16,Ville Area
+129,46-55,Female,Voice Agent Call,2025-01-04,Ville Area
+130,26-35,Female,Walk-in,2025-01-27,Ville Area
+131,65+,Male,Website Booking,2025-07-04,Ville Area
+132,46-55,Male,Referral,2025-12-06,Ville Area
+133,56-65,Male,Walk-in,2025-11-17,Ville Area
+134,46-55,Male,Referral,2025-04-14,Ville Area
+135,36-45,Female,Website Booking,2025-10-31,Ville Area
+136,56-65,Male,Voice Agent Call,2025-08-11,Ville Area
+137,56-65,Male,Voice Agent Call,2025-09-01,Ville Area
+138,65+,Female,Website Booking,2025-12-06,Ville Area
+139,36-45,Male,Voice Agent Call,2025-12-08,Ville Area
+140,26-35,Female,Walk-in,2025-04-07,Ville Area
+141,46-55,Female,Voice Agent Call,2025-09-28,Ville Area
+142,36-45,Male,Website Booking,2025-04-10,Ville Area
+143,36-45,Female,Website Booking,2025-09-19,Ville Area
+144,18-25,Male,Walk-in,2025-09-08,Ville Area
+145,36-45,Male,Voice Agent Call,2025-07-03,Ville Area
+146,46-55,Male,Referral,2025-11-26,Ville Area
+147,46-55,Male,Voice Agent Call,2025-02-03,Ville Area
+148,65+,Male,Website Booking,2025-10-29,Ville Area
+149,46-55,Female,Referral,2025-01-02,Ville Area
+150,46-55,Male,Voice Agent Call,2025-08-20,Ville Area
+151,46-55,Female,Website Booking,2025-02-28,Ville Area
+152,56-65,Male,Website Booking,2025-07-20,Ville Area
+153,18-25,Male,Voice Agent Call,2025-07-24,Ville Area
+154,18-25,Male,Walk-in,2025-01-28,Ville Area
+155,46-55,Female,Referral,2025-07-18,Ville Area
+156,26-35,Male,Referral,2025-08-01,Ville Area
+157,26-35,Female,Voice Agent Call,2025-06-06,Ville Area
+158,65+,Male,Referral,2025-04-23,Ville Area
+159,36-45,Female,Voice Agent Call,2025-11-24,Ville Area
+160,36-45,Female,Website Booking,2025-09-06,Ville Area
+161,36-45,Female,Website Booking,2025-05-09,Ville Area
+162,36-45,Female,Referral,2025-12-21,Ville Area
+163,18-25,Male,Referral,2025-12-03,Ville Area
+164,56-65,Male,Walk-in,2025-11-11,Ville Area
+165,26-35,Male,Website Booking,2025-11-17,Ville Area
+166,26-35,Female,Voice Agent Call,2025-03-07,Ville Area
+167,65+,Female,Walk-in,2025-10-12,Ville Area
+168,36-45,Male,Walk-in,2025-10-20,Ville Area
+169,46-55,Male,Referral,2025-04-08,Ville Area
+170,46-55,Female,Walk-in,2025-05-20,Ville Area
+171,36-45,Male,Referral,2025-11-09,Ville Area
+172,56-65,Male,Voice Agent Call,2025-03-14,Ville Area
+173,26-35,Female,Referral,2025-05-08,Ville Area
+174,26-35,Female,Website Booking,2025-03-23,Ville Area
+175,65+,Female,Referral,2025-05-26,Ville Area
+176,36-45,Male,Voice Agent Call,2025-11-11,Ville Area
+177,18-25,Female,Walk-in,2025-05-08,Ville Area
+178,65+,Female,Website Booking,2025-09-05,Ville Area
+179,46-55,Female,Referral,2025-12-08,Ville Area
+180,26-35,Male,Voice Agent Call,2025-11-16,Ville Area
+181,65+,Female,Voice Agent Call,2025-03-06,Ville Area
+182,46-55,Female,Website Booking,2025-01-14,Ville Area
+183,18-25,Female,Website Booking,2025-05-06,Ville Area
+184,46-55,Female,Referral,2025-06-08,Ville Area
+185,36-45,Female,Referral,2025-05-21,Ville Area
+186,26-35,Male,Voice Agent Call,2025-04-03,Ville Area
+187,46-55,Female,Walk-in,2025-01-01,Ville Area
+188,26-35,Male,Voice Agent Call,2025-05-13,Ville Area
+189,26-35,Female,Website Booking,2025-12-12,Ville Area
+190,36-45,Female,Website Booking,2025-08-15,Ville Area
+191,36-45,Female,Website Booking,2025-09-19,Ville Area
+192,36-45,Female,Referral,2025-07-04,Ville Area
+193,26-35,Female,Website Booking,2025-04-29,Ville Area
+194,26-35,Male,Referral,2025-07-21,Ville Area
+195,36-45,Male,Walk-in,2025-06-03,Ville Area
+196,26-35,Male,Voice Agent Call,2025-09-04,Ville Area
+197,18-25,Male,Voice Agent Call,2025-08-13,Ville Area
+198,36-45,Male,Website Booking,2025-05-28,Ville Area
+199,56-65,Male,Walk-in,2025-04-21,Ville Area
+200,26-35,Male,Voice Agent Call,2025-06-06,Ville Area
+201,26-35,Male,Voice Agent Call,2025-06-19,Ville Area
+202,18-25,Male,Website Booking,2025-09-03,Ville Area
+203,26-35,Male,Website Booking,2025-10-16,Ville Area
+204,46-55,Male,Walk-in,2025-08-28,Ville Area
+205,36-45,Male,Referral,2025-07-07,Ville Area
+206,56-65,Male,Voice Agent Call,2025-02-03,Ville Area
+207,46-55,Female,Voice Agent Call,2025-09-02,Ville Area
+208,26-35,Male,Website Booking,2025-10-21,Ville Area
+209,36-45,Male,Website Booking,2025-01-09,Ville Area
+210,46-55,Male,Voice Agent Call,2025-12-25,Ville Area
+211,46-55,Female,Website Booking,2025-06-15,Ville Area
+212,36-45,Male,Website Booking,2025-09-19,Ville Area
+213,36-45,Male,Voice Agent Call,2025-06-29,Ville Area
+214,26-35,Male,Website Booking,2025-02-23,Ville Area
+215,26-35,Male,Voice Agent Call,2025-11-21,Ville Area
+216,56-65,Female,Walk-in,2025-10-11,Ville Area
+217,46-55,Female,Voice Agent Call,2025-03-06,Ville Area
+218,36-45,Female,Walk-in,2025-01-19,Ville Area
+219,36-45,Male,Voice Agent Call,2025-11-30,Ville Area
+220,26-35,Female,Website Booking,2025-06-16,Ville Area
+221,26-35,Female,Website Booking,2025-08-31,Ville Area
+222,26-35,Male,Voice Agent Call,2025-12-12,Ville Area
+223,26-35,Male,Voice Agent Call,2025-08-12,Ville Area
+224,26-35,Male,Referral,2025-10-30,Ville Area
+225,18-25,Female,Website Booking,2025-11-23,Ville Area
+226,65+,Male,Website Booking,2025-06-13,Ville Area
+227,65+,Female,Walk-in,2025-11-02,Ville Area
+228,26-35,Male,Walk-in,2025-10-06,Ville Area
+229,56-65,Female,Website Booking,2025-08-17,Ville Area
+230,26-35,Female,Voice Agent Call,2025-06-10,Ville Area
+231,26-35,Male,Website Booking,2025-03-27,Ville Area
+232,26-35,Male,Website Booking,2025-04-27,Ville Area
+233,26-35,Female,Voice Agent Call,2025-02-20,Ville Area
+234,36-45,Female,Voice Agent Call,2025-05-20,Ville Area
+235,26-35,Male,Voice Agent Call,2025-09-15,Ville Area
+236,65+,Male,Walk-in,2025-06-01,Ville Area
+237,26-35,Female,Walk-in,2025-07-17,Ville Area
+238,36-45,Male,Website Booking,2025-01-23,Ville Area
+239,26-35,Female,Referral,2025-05-22,Ville Area
+240,65+,Male,Walk-in,2025-11-08,Ville Area
+241,56-65,Male,Voice Agent Call,2025-06-23,Ville Area
+242,46-55,Female,Referral,2025-04-19,Ville Area
+243,18-25,Female,Voice Agent Call,2025-11-07,Ville Area
+244,26-35,Male,Walk-in,2025-07-15,Ville Area
+245,46-55,Female,Website Booking,2025-06-27,Ville Area
+246,56-65,Male,Walk-in,2025-06-08,Ville Area
+247,36-45,Male,Website Booking,2025-05-22,Ville Area
+248,26-35,Female,Website Booking,2025-09-21,Ville Area
+249,26-35,Female,Website Booking,2025-12-01,Ville Area
+250,36-45,Female,Walk-in,2025-11-27,Ville Area
+251,18-25,Female,Walk-in,2025-01-31,Ville Area
+252,26-35,Male,Walk-in,2025-02-19,Ville Area
+253,36-45,Female,Referral,2025-03-08,Ville Area
+254,46-55,Male,Voice Agent Call,2025-05-18,Ville Area
+255,26-35,Female,Voice Agent Call,2025-06-15,Ville Area
+256,36-45,Female,Referral,2025-10-05,Ville Area
+257,26-35,Female,Voice Agent Call,2025-04-12,Ville Area
+258,56-65,Male,Website Booking,2025-04-02,Ville Area
+259,46-55,Male,Voice Agent Call,2025-06-21,Ville Area
+260,46-55,Female,Walk-in,2025-12-30,Ville Area
+261,46-55,Female,Voice Agent Call,2025-03-23,Ville Area
+262,26-35,Male,Referral,2025-10-12,Ville Area
+263,36-45,Male,Website Booking,2025-10-02,Ville Area
+264,65+,Male,Website Booking,2025-03-14,Ville Area
+265,36-45,Female,Voice Agent Call,2025-08-15,Ville Area
+266,56-65,Female,Website Booking,2025-02-15,Ville Area
+267,46-55,Female,Walk-in,2025-07-25,Ville Area
+268,26-35,Female,Website Booking,2025-06-19,Ville Area
+269,36-45,Female,Referral,2025-10-07,Ville Area
+270,56-65,Male,Voice Agent Call,2025-08-09,Ville Area
+271,65+,Female,Voice Agent Call,2025-10-11,Ville Area
+272,56-65,Female,Website Booking,2025-12-18,Ville Area
+273,36-45,Male,Voice Agent Call,2025-07-30,Ville Area
+274,26-35,Female,Voice Agent Call,2025-07-29,Ville Area
+275,26-35,Male,Website Booking,2025-05-25,Ville Area
+276,56-65,Male,Website Booking,2025-01-28,Ville Area
+277,46-55,Male,Voice Agent Call,2025-02-07,Ville Area
+278,36-45,Male,Voice Agent Call,2025-11-06,Ville Area
+279,36-45,Male,Referral,2025-10-17,Ville Area
+280,26-35,Female,Walk-in,2025-05-07,Ville Area
+281,18-25,Female,Voice Agent Call,2025-08-29,Ville Area
+282,65+,Male,Website Booking,2025-07-04,Ville Area
+283,18-25,Female,Website Booking,2025-01-05,Ville Area
+284,36-45,Male,Walk-in,2025-10-27,Ville Area
+285,26-35,Female,Voice Agent Call,2025-06-07,Ville Area
+286,26-35,Male,Website Booking,2025-08-20,Ville Area
+287,36-45,Male,Walk-in,2025-09-15,Ville Area
+288,36-45,Female,Website Booking,2025-03-06,Ville Area
+289,26-35,Female,Voice Agent Call,2025-08-13,Ville Area
+290,26-35,Female,Referral,2025-06-19,Ville Area
+291,26-35,Male,Walk-in,2025-04-28,Ville Area
+292,26-35,Male,Voice Agent Call,2025-10-30,Ville Area
+293,46-55,Female,Voice Agent Call,2025-04-12,Ville Area
+294,26-35,Male,Walk-in,2025-03-30,Ville Area
+295,18-25,Male,Walk-in,2025-07-27,Ville Area
+296,26-35,Female,Voice Agent Call,2025-05-03,Ville Area
+297,18-25,Male,Walk-in,2025-11-06,Ville Area
+298,56-65,Female,Website Booking,2025-06-27,Ville Area
+299,46-55,Male,Voice Agent Call,2025-10-18,Ville Area
+300,56-65,Male,Voice Agent Call,2025-04-12,Ville Area
+301,26-35,Male,Voice Agent Call,2025-07-22,Ville Area
+302,36-45,Male,Referral,2025-02-01,Ville Area
+303,46-55,Male,Voice Agent Call,2025-06-27,Ville Area
+304,26-35,Female,Voice Agent Call,2025-09-09,Ville Area
+305,36-45,Male,Website Booking,2025-06-13,Ville Area
+306,36-45,Male,Referral,2025-02-03,Ville Area
+307,46-55,Male,Referral,2025-05-28,Ville Area
+308,36-45,Female,Walk-in,2025-04-22,Ville Area
+309,36-45,Male,Voice Agent Call,2025-06-22,Ville Area
+310,36-45,Female,Voice Agent Call,2025-06-04,Ville Area
+311,18-25,Female,Referral,2025-05-09,Ville Area
+312,36-45,Male,Voice Agent Call,2025-04-09,Ville Area
+313,18-25,Female,Voice Agent Call,2025-03-25,Ville Area
+314,36-45,Male,Website Booking,2025-04-25,Ville Area
+315,46-55,Female,Voice Agent Call,2025-03-11,Ville Area
+316,18-25,Male,Referral,2025-04-11,Ville Area
+317,56-65,Female,Website Booking,2025-12-23,Ville Area
+318,46-55,Male,Referral,2025-04-18,Ville Area
+319,36-45,Male,Website Booking,2025-03-07,Ville Area
+320,18-25,Male,Walk-in,2025-09-15,Ville Area
+321,18-25,Female,Voice Agent Call,2025-04-10,Ville Area
+322,26-35,Male,Website Booking,2025-07-21,Ville Area
+323,46-55,Male,Website Booking,2025-08-21,Ville Area
+324,36-45,Female,Referral,2025-02-07,Ville Area
+325,46-55,Male,Voice Agent Call,2025-07-28,Ville Area
+326,26-35,Female,Voice Agent Call,2025-06-24,Ville Area
+327,36-45,Female,Website Booking,2025-03-09,Ville Area
+328,46-55,Male,Voice Agent Call,2025-04-02,Ville Area
+329,46-55,Female,Walk-in,2025-02-11,Ville Area
+330,36-45,Male,Walk-in,2025-05-26,Ville Area
+331,46-55,Female,Voice Agent Call,2025-07-30,Ville Area
+332,36-45,Male,Voice Agent Call,2025-02-25,Ville Area
+333,56-65,Male,Referral,2025-02-01,Ville Area
+334,36-45,Male,Website Booking,2025-02-13,Ville Area
+335,56-65,Female,Walk-in,2025-08-09,Ville Area
+336,46-55,Female,Referral,2025-10-10,Ville Area
+337,26-35,Female,Voice Agent Call,2025-06-13,Ville Area
+338,65+,Female,Voice Agent Call,2025-04-19,Ville Area
+339,46-55,Female,Voice Agent Call,2025-04-22,Ville Area
+340,36-45,Female,Voice Agent Call,2025-08-10,Ville Area
+341,46-55,Male,Referral,2025-12-11,Ville Area
+342,65+,Female,Website Booking,2025-08-16,Ville Area
+343,56-65,Female,Voice Agent Call,2025-08-29,Ville Area
+344,46-55,Male,Website Booking,2025-03-29,Ville Area
+345,26-35,Male,Voice Agent Call,2025-02-26,Ville Area
+346,46-55,Male,Walk-in,2025-06-13,Ville Area
+347,18-25,Male,Website Booking,2025-04-17,Ville Area
+348,46-55,Male,Walk-in,2025-04-15,Ville Area
+349,56-65,Female,Voice Agent Call,2025-09-13,Ville Area
+350,18-25,Female,Voice Agent Call,2025-01-26,Ville Area
+351,56-65,Female,Referral,2025-12-03,Ville Area
+352,46-55,Female,Website Booking,2025-06-04,Ville Area
+353,46-55,Male,Website Booking,2025-08-24,Ville Area
+354,36-45,Female,Referral,2025-10-28,Ville Area
+355,46-55,Male,Website Booking,2025-01-22,Ville Area
+356,46-55,Male,Voice Agent Call,2025-08-05,Ville Area
+357,26-35,Male,Voice Agent Call,2025-06-09,Ville Area
+358,26-35,Male,Voice Agent Call,2025-09-08,Ville Area
+359,65+,Male,Website Booking,2025-12-10,Ville Area
+360,46-55,Male,Referral,2025-06-09,Ville Area
+361,46-55,Male,Website Booking,2025-11-20,Ville Area
+362,56-65,Female,Website Booking,2025-08-08,Ville Area
+363,36-45,Male,Referral,2025-02-03,Ville Area
+364,26-35,Female,Walk-in,2025-12-30,Ville Area
+365,36-45,Female,Voice Agent Call,2025-07-29,Ville Area
+366,26-35,Male,Voice Agent Call,2025-06-21,Ville Area
+367,46-55,Male,Voice Agent Call,2025-11-30,Ville Area
+368,65+,Female,Referral,2025-12-29,Ville Area
+369,65+,Male,Website Booking,2025-08-20,Ville Area
+370,46-55,Female,Voice Agent Call,2025-12-19,Ville Area
+371,46-55,Male,Voice Agent Call,2025-05-07,Ville Area
+372,36-45,Female,Website Booking,2025-04-27,Ville Area
+373,18-25,Female,Voice Agent Call,2025-11-09,Ville Area
+374,18-25,Female,Referral,2025-05-30,Ville Area
+375,56-65,Female,Walk-in,2025-04-15,Ville Area
+376,36-45,Male,Website Booking,2025-10-24,Ville Area
+377,26-35,Male,Walk-in,2025-06-15,Ville Area
+378,36-45,Male,Voice Agent Call,2025-04-02,Ville Area
+379,46-55,Male,Referral,2025-12-20,Ville Area
+380,36-45,Female,Website Booking,2025-11-11,Ville Area
+381,46-55,Male,Walk-in,2025-08-28,Ville Area
+382,36-45,Male,Referral,2025-05-31,Ville Area
+383,46-55,Female,Referral,2025-07-08,Ville Area
+384,56-65,Female,Referral,2025-08-16,Ville Area
+385,46-55,Female,Website Booking,2025-03-16,Ville Area
+386,46-55,Male,Referral,2025-12-04,Ville Area
+387,56-65,Male,Referral,2025-11-17,Ville Area
+388,18-25,Male,Walk-in,2025-02-14,Ville Area
+389,26-35,Female,Referral,2025-09-16,Ville Area
+390,36-45,Male,Voice Agent Call,2025-07-20,Ville Area
+391,36-45,Female,Walk-in,2025-02-03,Ville Area
+392,26-35,Female,Website Booking,2025-06-17,Ville Area
+393,46-55,Male,Walk-in,2025-08-24,Ville Area
+394,36-45,Female,Website Booking,2025-07-01,Ville Area
+395,36-45,Female,Voice Agent Call,2025-07-05,Ville Area
+396,56-65,Female,Voice Agent Call,2025-06-01,Ville Area
+397,26-35,Female,Voice Agent Call,2025-12-23,Ville Area
+398,36-45,Male,Walk-in,2025-06-16,Ville Area
+399,18-25,Female,Referral,2025-05-20,Ville Area
+400,65+,Female,Voice Agent Call,2025-11-11,Ville Area
+401,46-55,Male,Voice Agent Call,2025-10-09,Ville Area
+402,26-35,Female,Walk-in,2025-05-04,Ville Area
+403,46-55,Male,Voice Agent Call,2025-10-26,Ville Area
+404,65+,Male,Website Booking,2025-09-22,Ville Area
+405,26-35,Female,Walk-in,2025-11-11,Ville Area
+406,26-35,Male,Walk-in,2025-07-16,Ville Area
+407,46-55,Male,Referral,2025-05-02,Ville Area
+408,26-35,Male,Referral,2025-06-15,Ville Area
+409,36-45,Female,Website Booking,2025-11-13,Ville Area
+410,26-35,Female,Website Booking,2025-07-28,Ville Area
+411,56-65,Male,Voice Agent Call,2025-11-08,Ville Area
+412,18-25,Female,Website Booking,2025-01-16,Ville Area
+413,56-65,Male,Referral,2025-09-14,Ville Area
+414,26-35,Female,Walk-in,2025-05-21,Ville Area
+415,46-55,Female,Walk-in,2025-06-30,Ville Area
+416,36-45,Male,Voice Agent Call,2025-02-15,Ville Area
+417,56-65,Female,Walk-in,2025-11-13,Ville Area
+418,36-45,Male,Voice Agent Call,2025-02-06,Ville Area
+419,46-55,Male,Voice Agent Call,2025-01-06,Ville Area
+420,36-45,Male,Website Booking,2025-05-30,Ville Area
+421,26-35,Female,Voice Agent Call,2025-01-28,Ville Area
+422,36-45,Male,Voice Agent Call,2025-05-04,Ville Area
+423,26-35,Male,Website Booking,2025-08-25,Ville Area
+424,26-35,Female,Referral,2025-11-07,Ville Area
+425,46-55,Male,Website Booking,2025-12-14,Ville Area
+426,18-25,Male,Referral,2025-11-14,Ville Area
+427,26-35,Female,Website Booking,2025-08-13,Ville Area
+428,46-55,Female,Voice Agent Call,2025-08-18,Ville Area
+429,26-35,Female,Voice Agent Call,2025-12-30,Ville Area
+430,26-35,Male,Voice Agent Call,2025-06-07,Ville Area
+431,26-35,Male,Website Booking,2025-10-04,Ville Area
+432,46-55,Female,Voice Agent Call,2025-06-11,Ville Area
+433,26-35,Male,Walk-in,2025-11-25,Ville Area
+434,46-55,Male,Referral,2025-04-29,Ville Area
+435,18-25,Female,Walk-in,2025-04-17,Ville Area
+436,56-65,Female,Walk-in,2025-06-06,Ville Area
+437,26-35,Female,Voice Agent Call,2025-07-13,Ville Area
+438,56-65,Female,Walk-in,2025-03-03,Ville Area
+439,36-45,Female,Website Booking,2025-08-10,Ville Area
+440,46-55,Male,Voice Agent Call,2025-08-14,Ville Area
+441,26-35,Male,Referral,2025-07-01,Ville Area
+442,26-35,Female,Website Booking,2025-03-26,Ville Area
+443,26-35,Female,Walk-in,2025-06-17,Ville Area
+444,36-45,Female,Walk-in,2025-11-24,Ville Area
+445,26-35,Female,Referral,2025-11-25,Ville Area
+446,46-55,Male,Walk-in,2025-01-27,Ville Area
+447,18-25,Male,Voice Agent Call,2025-12-26,Ville Area
+448,36-45,Female,Walk-in,2025-08-21,Ville Area
+449,46-55,Male,Website Booking,2025-09-09,Ville Area
+450,26-35,Female,Voice Agent Call,2025-11-04,Ville Area
+451,56-65,Female,Website Booking,2025-12-30,Ville Area
+452,46-55,Female,Referral,2025-02-08,Ville Area
+453,56-65,Male,Voice Agent Call,2025-07-28,Ville Area
+454,36-45,Female,Voice Agent Call,2025-12-28,Ville Area
+455,36-45,Female,Walk-in,2025-01-08,Ville Area
+456,18-25,Female,Referral,2025-04-10,Ville Area
+457,26-35,Male,Referral,2025-11-28,Ville Area
+458,26-35,Female,Website Booking,2025-10-31,Ville Area
+459,26-35,Female,Website Booking,2025-10-10,Ville Area
+460,36-45,Male,Website Booking,2025-08-09,Ville Area
+461,26-35,Male,Referral,2025-03-21,Ville Area
+462,26-35,Female,Website Booking,2025-08-15,Ville Area
+463,46-55,Male,Referral,2025-08-17,Ville Area
+464,36-45,Male,Voice Agent Call,2025-04-23,Ville Area
+465,26-35,Female,Website Booking,2025-01-13,Ville Area
+466,46-55,Male,Voice Agent Call,2025-09-24,Ville Area
+467,36-45,Female,Voice Agent Call,2025-11-28,Ville Area
+468,26-35,Male,Walk-in,2025-09-30,Ville Area
+469,46-55,Male,Referral,2025-03-15,Ville Area
+470,46-55,Female,Referral,2025-07-13,Ville Area
+471,26-35,Male,Voice Agent Call,2025-10-30,Ville Area
+472,18-25,Female,Referral,2025-11-29,Ville Area
+473,18-25,Male,Website Booking,2025-12-19,Ville Area
+474,56-65,Male,Website Booking,2025-09-29,Ville Area
+475,18-25,Male,Referral,2025-10-20,Ville Area
+476,65+,Male,Referral,2025-12-17,Ville Area
+477,36-45,Female,Website Booking,2025-10-02,Ville Area
+478,36-45,Female,Walk-in,2025-11-10,Ville Area
+479,18-25,Male,Voice Agent Call,2025-12-19,Ville Area
+480,46-55,Male,Walk-in,2025-02-02,Ville Area
+481,65+,Male,Walk-in,2025-01-06,Ville Area
+482,36-45,Female,Voice Agent Call,2025-06-15,Ville Area
+483,46-55,Female,Referral,2025-08-01,Ville Area
+484,46-55,Female,Website Booking,2025-02-09,Ville Area
+485,56-65,Female,Voice Agent Call,2025-06-21,Ville Area
+486,56-65,Female,Walk-in,2025-11-30,Ville Area
+487,26-35,Female,Website Booking,2025-08-24,Ville Area
+488,46-55,Male,Walk-in,2025-11-28,Ville Area
+489,65+,Male,Referral,2025-08-25,Ville Area
+490,26-35,Female,Walk-in,2025-02-20,Ville Area
+491,36-45,Female,Referral,2025-04-21,Ville Area
+492,26-35,Male,Walk-in,2025-02-12,Ville Area
+493,46-55,Female,Walk-in,2025-11-19,Ville Area
+494,36-45,Female,Voice Agent Call,2025-05-22,Ville Area
+495,36-45,Male,Website Booking,2025-09-02,Ville Area
+496,26-35,Male,Walk-in,2025-08-02,Ville Area
+497,26-35,Male,Voice Agent Call,2025-11-19,Ville Area
+498,26-35,Male,Voice Agent Call,2025-10-31,Ville Area
+499,36-45,Female,Website Booking,2025-12-08,Ville Area
+500,36-45,Male,Referral,2025-01-12,Ville Area
+501,36-45,Male,Voice Agent Call,2025-03-21,Ville Area
+502,26-35,Male,Website Booking,2025-12-13,Ville Area
+503,36-45,Female,Website Booking,2025-02-06,Ville Area
+504,46-55,Female,Walk-in,2025-07-18,Ville Area
+505,65+,Male,Voice Agent Call,2025-01-23,Ville Area
+506,18-25,Female,Referral,2025-03-11,Ville Area
+507,26-35,Female,Voice Agent Call,2025-12-12,Ville Area
+508,56-65,Male,Voice Agent Call,2025-02-03,Ville Area
+509,36-45,Male,Voice Agent Call,2025-08-22,Ville Area
+510,26-35,Female,Website Booking,2025-01-19,Ville Area
+511,26-35,Female,Walk-in,2025-03-30,Ville Area
+512,26-35,Male,Voice Agent Call,2025-10-14,Ville Area
+513,26-35,Female,Voice Agent Call,2025-01-25,Ville Area
+514,36-45,Female,Voice Agent Call,2025-08-02,Ville Area
+515,36-45,Male,Referral,2025-04-30,Ville Area
+516,36-45,Female,Website Booking,2025-10-15,Ville Area
+517,18-25,Female,Referral,2025-04-11,Ville Area
+518,36-45,Female,Referral,2025-12-26,Ville Area
+519,26-35,Male,Website Booking,2025-10-18,Ville Area
+520,36-45,Female,Referral,2025-08-29,Ville Area
+521,26-35,Male,Walk-in,2025-02-17,Ville Area
+522,26-35,Female,Website Booking,2025-10-15,Ville Area
+523,46-55,Male,Walk-in,2025-08-03,Ville Area
+524,36-45,Female,Voice Agent Call,2025-03-05,Ville Area
+525,46-55,Female,Voice Agent Call,2025-02-16,Ville Area
+526,18-25,Male,Walk-in,2025-07-11,Ville Area
+527,36-45,Female,Voice Agent Call,2025-06-23,Ville Area
+528,26-35,Female,Website Booking,2025-07-06,Ville Area
+529,65+,Male,Walk-in,2025-06-14,Ville Area
+530,26-35,Male,Walk-in,2025-12-11,Ville Area
+531,46-55,Female,Voice Agent Call,2025-09-22,Ville Area
+532,18-25,Female,Website Booking,2025-06-16,Ville Area
+533,26-35,Male,Voice Agent Call,2025-01-23,Ville Area
+534,56-65,Male,Website Booking,2025-11-05,Ville Area
+535,26-35,Male,Voice Agent Call,2025-09-07,Ville Area
+536,36-45,Male,Walk-in,2025-09-17,Ville Area
+537,26-35,Female,Referral,2025-01-27,Ville Area
+538,46-55,Female,Website Booking,2025-04-28,Ville Area
+539,26-35,Female,Referral,2025-01-24,Ville Area
+540,46-55,Female,Walk-in,2025-08-16,Ville Area
+541,36-45,Male,Website Booking,2025-05-19,Ville Area
+542,65+,Male,Walk-in,2025-06-15,Ville Area
+543,26-35,Female,Voice Agent Call,2025-02-06,Ville Area
+544,36-45,Female,Website Booking,2025-11-07,Ville Area
+545,46-55,Female,Referral,2025-06-06,Ville Area
+546,26-35,Male,Voice Agent Call,2025-05-31,Ville Area
+547,65+,Female,Website Booking,2025-05-26,Ville Area
+548,56-65,Female,Walk-in,2025-04-24,Ville Area
+549,18-25,Female,Voice Agent Call,2025-08-31,Ville Area
+550,46-55,Female,Walk-in,2025-12-14,Ville Area
+551,18-25,Male,Voice Agent Call,2025-01-25,Ville Area
+552,26-35,Male,Referral,2025-02-03,Ville Area
+553,36-45,Male,Website Booking,2025-09-29,Ville Area
+554,36-45,Female,Website Booking,2025-10-23,Ville Area
+555,56-65,Female,Referral,2025-08-02,Ville Area
+556,56-65,Male,Referral,2025-09-01,Ville Area
+557,18-25,Female,Website Booking,2025-05-09,Ville Area
+558,56-65,Female,Walk-in,2025-11-12,Ville Area
+559,46-55,Male,Voice Agent Call,2025-12-19,Ville Area
+560,26-35,Male,Walk-in,2025-05-08,Ville Area
+561,26-35,Female,Walk-in,2025-02-26,Ville Area
+562,46-55,Male,Referral,2025-03-23,Ville Area
+563,56-65,Female,Website Booking,2025-05-08,Ville Area
+564,46-55,Male,Website Booking,2025-02-11,Ville Area
+565,26-35,Male,Website Booking,2025-07-28,Ville Area
+566,18-25,Male,Voice Agent Call,2025-11-04,Ville Area
+567,65+,Female,Referral,2025-08-10,Ville Area
+568,36-45,Male,Website Booking,2025-01-11,Ville Area
+569,36-45,Male,Walk-in,2025-09-13,Ville Area
+570,26-35,Female,Walk-in,2025-12-02,Ville Area
+571,26-35,Male,Walk-in,2025-01-03,Ville Area
+572,36-45,Male,Referral,2025-07-26,Ville Area
+573,18-25,Female,Referral,2025-01-26,Ville Area
+574,26-35,Male,Voice Agent Call,2025-02-03,Ville Area
+575,26-35,Male,Walk-in,2025-05-17,Ville Area
+576,18-25,Female,Referral,2025-05-05,Ville Area
+577,46-55,Female,Voice Agent Call,2025-04-24,Ville Area
+578,36-45,Female,Website Booking,2025-10-10,Ville Area
+579,18-25,Female,Website Booking,2025-11-18,Ville Area
+580,26-35,Male,Website Booking,2025-02-27,Ville Area
+581,46-55,Female,Walk-in,2025-09-03,Ville Area
+582,18-25,Male,Website Booking,2025-06-11,Ville Area
+583,18-25,Male,Walk-in,2025-06-26,Ville Area
+584,18-25,Female,Voice Agent Call,2025-05-31,Ville Area
+585,18-25,Male,Referral,2025-10-02,Ville Area
+586,46-55,Female,Website Booking,2025-05-06,Ville Area
+587,18-25,Female,Website Booking,2025-04-14,Ville Area
+588,56-65,Male,Website Booking,2025-07-11,Ville Area
+589,26-35,Male,Walk-in,2025-01-17,Ville Area
+590,36-45,Male,Website Booking,2025-12-25,Ville Area
+591,36-45,Female,Referral,2025-01-03,Ville Area
+592,65+,Female,Voice Agent Call,2025-12-11,Ville Area
+593,46-55,Male,Voice Agent Call,2025-10-06,Ville Area
+594,56-65,Male,Referral,2025-04-30,Ville Area
+595,36-45,Female,Walk-in,2025-07-01,Ville Area
+596,56-65,Female,Website Booking,2025-03-05,Ville Area
+597,18-25,Female,Voice Agent Call,2025-07-13,Ville Area
+598,46-55,Female,Walk-in,2025-07-02,Ville Area
+599,18-25,Male,Walk-in,2025-01-27,Ville Area
+600,18-25,Male,Voice Agent Call,2025-06-08,Ville Area
+601,65+,Female,Website Booking,2025-12-02,Ville Area
+602,26-35,Male,Walk-in,2025-07-29,Ville Area
+603,46-55,Male,Voice Agent Call,2025-09-16,Ville Area
+604,18-25,Female,Walk-in,2025-04-16,Ville Area
+605,26-35,Male,Voice Agent Call,2025-01-08,Ville Area
+606,65+,Male,Walk-in,2025-03-04,Ville Area
+607,36-45,Male,Voice Agent Call,2025-10-30,Ville Area
+608,18-25,Female,Walk-in,2025-02-02,Ville Area
+609,36-45,Female,Voice Agent Call,2025-03-30,Ville Area
+610,65+,Female,Voice Agent Call,2025-07-10,Ville Area
+611,65+,Female,Website Booking,2025-11-13,Ville Area
+612,46-55,Female,Walk-in,2025-03-22,Ville Area
+613,18-25,Male,Referral,2025-01-28,Ville Area
+614,26-35,Male,Website Booking,2025-07-13,Ville Area
+615,36-45,Female,Referral,2025-11-26,Ville Area
+616,26-35,Male,Voice Agent Call,2025-05-08,Ville Area
+617,56-65,Female,Voice Agent Call,2025-03-28,Ville Area
+618,46-55,Female,Referral,2025-04-04,Ville Area
+619,56-65,Male,Walk-in,2025-08-08,Ville Area
+620,36-45,Female,Walk-in,2025-03-06,Ville Area
+621,46-55,Female,Voice Agent Call,2025-06-18,Ville Area
+622,36-45,Female,Referral,2025-09-05,Ville Area
+623,18-25,Male,Voice Agent Call,2025-11-11,Ville Area
+624,46-55,Female,Voice Agent Call,2025-02-24,Ville Area
+625,36-45,Female,Walk-in,2025-06-20,Ville Area
+626,36-45,Female,Website Booking,2025-10-17,Ville Area
+627,26-35,Female,Walk-in,2025-05-09,Ville Area
+628,56-65,Female,Walk-in,2025-04-23,Ville Area
+629,26-35,Male,Voice Agent Call,2025-01-14,Ville Area
+630,26-35,Female,Referral,2025-10-30,Ville Area
+631,18-25,Male,Walk-in,2025-08-23,Ville Area
+632,26-35,Female,Walk-in,2025-08-12,Ville Area
+633,36-45,Male,Website Booking,2025-06-18,Ville Area
+634,46-55,Female,Voice Agent Call,2025-06-13,Ville Area
+635,46-55,Male,Walk-in,2025-04-28,Ville Area
+636,26-35,Female,Website Booking,2025-07-02,Ville Area
+637,26-35,Male,Voice Agent Call,2025-06-13,Ville Area
+638,56-65,Female,Website Booking,2025-12-24,Ville Area
+639,36-45,Female,Referral,2025-07-03,Ville Area
+640,36-45,Male,Website Booking,2025-01-15,Ville Area
+641,46-55,Male,Website Booking,2025-12-27,Ville Area
+642,26-35,Female,Voice Agent Call,2025-05-13,Ville Area
+643,36-45,Female,Walk-in,2025-05-22,Ville Area
+644,18-25,Female,Website Booking,2025-09-05,Ville Area
+645,36-45,Female,Walk-in,2025-10-15,Ville Area
+646,46-55,Male,Referral,2025-01-24,Ville Area
+647,36-45,Male,Voice Agent Call,2025-07-23,Ville Area
+648,26-35,Female,Walk-in,2025-04-14,Ville Area
+649,46-55,Female,Website Booking,2025-05-02,Ville Area
+650,26-35,Male,Website Booking,2025-11-30,Ville Area
+651,18-25,Male,Website Booking,2025-12-19,Ville Area
+652,46-55,Female,Referral,2025-02-16,Ville Area
+653,36-45,Male,Walk-in,2025-04-23,Ville Area
+654,46-55,Male,Website Booking,2025-08-23,Ville Area
+655,56-65,Male,Website Booking,2025-10-23,Ville Area
+656,36-45,Male,Website Booking,2025-08-24,Ville Area
+657,26-35,Male,Voice Agent Call,2025-07-05,Ville Area
+658,56-65,Male,Website Booking,2025-05-12,Ville Area
+659,26-35,Female,Voice Agent Call,2025-12-13,Ville Area
+660,36-45,Female,Referral,2025-12-11,Ville Area
+661,26-35,Female,Website Booking,2025-03-11,Ville Area
+662,36-45,Male,Voice Agent Call,2025-02-26,Ville Area
+663,46-55,Female,Website Booking,2025-11-04,Ville Area
+664,46-55,Female,Voice Agent Call,2025-07-04,Ville Area
+665,36-45,Male,Walk-in,2025-08-29,Ville Area
+666,46-55,Female,Voice Agent Call,2025-08-06,Ville Area
+667,18-25,Male,Voice Agent Call,2025-03-01,Ville Area
+668,26-35,Female,Voice Agent Call,2025-09-20,Ville Area
+669,26-35,Female,Website Booking,2025-05-30,Ville Area
+670,46-55,Male,Website Booking,2025-12-19,Ville Area
+671,18-25,Male,Referral,2025-10-01,Ville Area
+672,18-25,Female,Website Booking,2025-03-27,Ville Area
+673,26-35,Female,Voice Agent Call,2025-04-23,Ville Area
+674,46-55,Female,Website Booking,2025-11-26,Ville Area
+675,56-65,Male,Website Booking,2025-05-14,Ville Area
+676,26-35,Female,Referral,2025-06-18,Ville Area
+677,26-35,Female,Voice Agent Call,2025-10-11,Ville Area
+678,36-45,Male,Referral,2025-12-18,Ville Area
+679,36-45,Male,Voice Agent Call,2025-10-19,Ville Area
+680,26-35,Male,Voice Agent Call,2025-11-14,Ville Area
+681,56-65,Female,Website Booking,2025-08-22,Ville Area
+682,18-25,Female,Walk-in,2025-07-21,Ville Area
+683,18-25,Female,Website Booking,2025-09-16,Ville Area
+684,18-25,Male,Website Booking,2025-04-14,Ville Area
+685,26-35,Female,Referral,2025-04-10,Ville Area
+686,46-55,Male,Website Booking,2025-10-30,Ville Area
+687,46-55,Female,Voice Agent Call,2025-12-11,Ville Area
+688,36-45,Female,Website Booking,2025-10-25,Ville Area
+689,18-25,Female,Voice Agent Call,2025-12-05,Ville Area
+690,26-35,Male,Website Booking,2025-01-20,Ville Area
+691,46-55,Female,Voice Agent Call,2025-03-27,Ville Area
+692,56-65,Female,Referral,2025-05-17,Ville Area
+693,26-35,Male,Referral,2025-04-27,Ville Area
+694,46-55,Male,Voice Agent Call,2025-11-02,Ville Area
+695,36-45,Female,Website Booking,2025-10-16,Ville Area
+696,36-45,Male,Walk-in,2025-01-14,Ville Area
+697,46-55,Male,Walk-in,2025-09-11,Ville Area
+698,65+,Male,Website Booking,2025-10-04,Ville Area
+699,26-35,Female,Website Booking,2025-06-13,Ville Area
+700,36-45,Female,Website Booking,2025-11-26,Ville Area
+701,56-65,Female,Voice Agent Call,2025-04-04,Ville Area
+702,46-55,Female,Voice Agent Call,2025-07-19,Ville Area
+703,56-65,Female,Voice Agent Call,2025-02-10,Ville Area
+704,65+,Male,Voice Agent Call,2025-03-28,Ville Area
+705,26-35,Female,Walk-in,2025-01-18,Ville Area
+706,26-35,Male,Website Booking,2025-08-21,Ville Area
+707,18-25,Female,Walk-in,2025-01-23,Ville Area
+708,36-45,Female,Website Booking,2025-08-06,Ville Area
+709,65+,Female,Walk-in,2025-08-19,Ville Area
+710,26-35,Female,Website Booking,2025-09-19,Ville Area
+711,26-35,Male,Website Booking,2025-06-06,Ville Area
+712,36-45,Female,Referral,2025-03-29,Ville Area
+713,18-25,Female,Voice Agent Call,2025-03-10,Ville Area
+714,56-65,Female,Website Booking,2025-07-10,Ville Area
+715,46-55,Male,Website Booking,2025-01-25,Ville Area
+716,46-55,Male,Website Booking,2025-05-23,Ville Area
+717,36-45,Female,Website Booking,2025-01-16,Ville Area
+718,26-35,Female,Referral,2025-12-24,Ville Area
+719,18-25,Male,Voice Agent Call,2025-09-30,Ville Area
+720,26-35,Male,Walk-in,2025-10-15,Ville Area
+721,46-55,Female,Website Booking,2025-03-29,Ville Area
+722,56-65,Male,Referral,2025-10-08,Ville Area
+723,36-45,Male,Walk-in,2025-02-18,Ville Area
+724,26-35,Female,Voice Agent Call,2025-07-18,Ville Area
+725,26-35,Female,Voice Agent Call,2025-10-30,Ville Area
+726,56-65,Male,Walk-in,2025-12-24,Ville Area
+727,46-55,Female,Voice Agent Call,2025-08-18,Ville Area
+728,26-35,Male,Voice Agent Call,2025-01-23,Ville Area
+729,46-55,Female,Referral,2025-01-14,Ville Area
+730,46-55,Female,Walk-in,2025-01-16,Ville Area
+731,26-35,Female,Walk-in,2025-11-19,Ville Area
+732,36-45,Male,Website Booking,2025-12-06,Ville Area
+733,36-45,Female,Website Booking,2025-12-27,Ville Area
+734,26-35,Female,Voice Agent Call,2025-04-03,Ville Area
+735,36-45,Male,Walk-in,2025-04-15,Ville Area
+736,56-65,Male,Referral,2025-11-12,Ville Area
+737,26-35,Female,Walk-in,2025-04-10,Ville Area
+738,46-55,Male,Referral,2025-06-09,Ville Area
+739,46-55,Male,Referral,2025-09-28,Ville Area
+740,26-35,Female,Voice Agent Call,2025-05-04,Ville Area
+741,46-55,Female,Voice Agent Call,2025-06-30,Ville Area
+742,26-35,Male,Website Booking,2025-05-14,Ville Area
+743,26-35,Female,Voice Agent Call,2025-10-19,Ville Area
+744,26-35,Female,Voice Agent Call,2025-01-29,Ville Area
+745,56-65,Female,Walk-in,2025-07-18,Ville Area
+746,36-45,Female,Voice Agent Call,2025-02-07,Ville Area
+747,18-25,Male,Walk-in,2025-08-29,Ville Area
+748,18-25,Female,Referral,2025-06-12,Ville Area
+749,56-65,Female,Voice Agent Call,2025-03-02,Ville Area
+750,56-65,Female,Voice Agent Call,2025-05-08,Ville Area
+751,18-25,Female,Walk-in,2025-09-22,Ville Area
+752,46-55,Female,Website Booking,2025-08-12,Ville Area
+753,36-45,Male,Voice Agent Call,2025-04-10,Ville Area
+754,36-45,Female,Website Booking,2025-01-28,Ville Area
+755,56-65,Male,Website Booking,2025-05-13,Ville Area
+756,36-45,Female,Walk-in,2025-12-13,Ville Area
+757,26-35,Female,Voice Agent Call,2025-11-05,Ville Area
+758,26-35,Female,Walk-in,2025-01-13,Ville Area
+759,65+,Female,Walk-in,2025-03-27,Ville Area
+760,36-45,Female,Voice Agent Call,2025-05-12,Ville Area
+761,26-35,Male,Website Booking,2025-08-09,Ville Area
+762,18-25,Male,Voice Agent Call,2025-12-12,Ville Area
+763,65+,Male,Website Booking,2025-06-11,Ville Area
+764,26-35,Female,Voice Agent Call,2025-07-28,Ville Area
+765,26-35,Female,Voice Agent Call,2025-05-25,Ville Area
+766,18-25,Male,Voice Agent Call,2025-04-01,Ville Area
+767,18-25,Male,Walk-in,2025-01-10,Ville Area
+768,36-45,Female,Voice Agent Call,2025-07-01,Ville Area
+769,56-65,Male,Voice Agent Call,2025-11-29,Ville Area
+770,36-45,Male,Website Booking,2025-04-06,Ville Area
+771,36-45,Female,Website Booking,2025-09-14,Ville Area
+772,46-55,Female,Voice Agent Call,2025-12-29,Ville Area
+773,26-35,Male,Website Booking,2025-09-10,Ville Area
+774,36-45,Female,Walk-in,2025-03-14,Ville Area
+775,36-45,Male,Referral,2025-11-07,Ville Area
+776,65+,Female,Voice Agent Call,2025-03-04,Ville Area
+777,36-45,Male,Voice Agent Call,2025-12-30,Ville Area
+778,18-25,Female,Walk-in,2025-09-01,Ville Area
+779,18-25,Male,Website Booking,2025-07-20,Ville Area
+780,26-35,Male,Website Booking,2025-11-21,Ville Area
+781,46-55,Male,Voice Agent Call,2025-09-17,Ville Area
+782,26-35,Female,Walk-in,2025-10-16,Ville Area
+783,46-55,Male,Website Booking,2025-02-14,Ville Area
+784,18-25,Female,Referral,2025-10-16,Ville Area
+785,36-45,Female,Walk-in,2025-10-15,Ville Area
+786,18-25,Female,Voice Agent Call,2025-05-12,Ville Area
+787,36-45,Male,Voice Agent Call,2025-06-20,Ville Area
+788,36-45,Male,Website Booking,2025-08-11,Ville Area
+789,36-45,Male,Voice Agent Call,2025-01-24,Ville Area
+790,36-45,Male,Walk-in,2025-12-30,Ville Area
+791,46-55,Female,Walk-in,2025-07-11,Ville Area
+792,36-45,Female,Voice Agent Call,2025-10-27,Ville Area
+793,26-35,Female,Website Booking,2025-02-15,Ville Area
+794,46-55,Female,Referral,2025-08-22,Ville Area
+795,56-65,Male,Voice Agent Call,2025-06-19,Ville Area
+796,36-45,Male,Website Booking,2025-02-16,Ville Area
+797,46-55,Female,Website Booking,2025-10-07,Ville Area
+798,26-35,Male,Voice Agent Call,2025-06-07,Ville Area
+799,56-65,Male,Voice Agent Call,2025-10-30,Ville Area
+800,18-25,Female,Walk-in,2025-04-21,Ville Area
+801,26-35,Male,Website Booking,2025-04-28,Ville Area
+802,26-35,Female,Website Booking,2025-05-06,Ville Area
+803,26-35,Male,Referral,2025-11-04,Ville Area
+804,36-45,Female,Voice Agent Call,2025-03-13,Ville Area
+805,36-45,Male,Website Booking,2025-02-15,Ville Area
+806,65+,Male,Voice Agent Call,2025-08-12,Ville Area
+807,18-25,Male,Voice Agent Call,2025-07-02,Ville Area
+808,18-25,Female,Website Booking,2025-08-04,Ville Area
+809,26-35,Female,Voice Agent Call,2025-03-04,Ville Area
+810,65+,Male,Referral,2025-11-03,Ville Area
+811,36-45,Female,Referral,2025-10-28,Ville Area
+812,26-35,Female,Website Booking,2025-01-30,Ville Area
+813,26-35,Male,Website Booking,2025-08-26,Ville Area
+814,26-35,Female,Website Booking,2025-08-13,Ville Area
+815,46-55,Female,Website Booking,2025-07-01,Ville Area
+816,26-35,Male,Voice Agent Call,2025-08-22,Ville Area
+817,18-25,Male,Voice Agent Call,2025-06-25,Ville Area
+818,65+,Female,Website Booking,2025-04-19,Ville Area
+819,36-45,Male,Website Booking,2025-09-08,Ville Area
+820,36-45,Female,Website Booking,2025-06-10,Ville Area
+821,65+,Female,Walk-in,2025-06-19,Ville Area
+822,36-45,Female,Voice Agent Call,2025-08-09,Ville Area
+823,26-35,Male,Website Booking,2025-11-10,Ville Area
+824,36-45,Male,Referral,2025-09-25,Ville Area
+825,56-65,Female,Website Booking,2025-12-22,Ville Area
+826,56-65,Male,Walk-in,2025-10-04,Ville Area
+827,18-25,Female,Voice Agent Call,2025-04-27,Ville Area
+828,56-65,Female,Voice Agent Call,2025-02-14,Ville Area
+829,36-45,Female,Website Booking,2025-04-01,Ville Area
+830,56-65,Female,Website Booking,2025-01-19,Ville Area
+831,26-35,Male,Walk-in,2025-11-11,Ville Area
+832,26-35,Female,Website Booking,2025-04-01,Ville Area
+833,36-45,Female,Referral,2025-10-24,Ville Area
+834,26-35,Female,Walk-in,2025-03-11,Ville Area
+835,36-45,Female,Voice Agent Call,2025-07-01,Ville Area
+836,18-25,Female,Website Booking,2025-07-01,Ville Area
+837,56-65,Female,Voice Agent Call,2025-07-01,Ville Area
+838,56-65,Male,Website Booking,2025-12-11,Ville Area
+839,36-45,Female,Voice Agent Call,2025-12-18,Ville Area
+840,36-45,Female,Walk-in,2025-08-01,Ville Area
+841,46-55,Male,Voice Agent Call,2025-01-19,Ville Area
+842,26-35,Female,Voice Agent Call,2025-08-06,Ville Area
+843,26-35,Female,Voice Agent Call,2025-04-15,Ville Area
+844,65+,Female,Referral,2025-11-05,Ville Area
+845,26-35,Male,Walk-in,2025-02-18,Ville Area
+846,56-65,Female,Voice Agent Call,2025-09-22,Ville Area
+847,46-55,Female,Walk-in,2025-05-14,Ville Area
+848,46-55,Female,Website Booking,2025-01-19,Ville Area
+849,18-25,Female,Voice Agent Call,2025-05-12,Ville Area
+850,26-35,Male,Voice Agent Call,2025-01-27,Ville Area
